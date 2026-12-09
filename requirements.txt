@@ -1,0 +1,9 @@
+streamlit
+tensorflow-cpu
+scikit-learn
+scikit-fuzzy
+numpy
+pandas
+joblib
+scipy
+networkx
