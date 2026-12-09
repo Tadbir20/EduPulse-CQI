@@ -67,7 +67,8 @@ A `scikit-fuzzy` control system evaluates `cgpa` (`low`, `medium`, `high`) and `
 
 1. **Clone or open the project folder:**
    ```bash
-   cd "d:\EduPulse CQI"
+   git clone https://github.com/Tadbir20/EduPulse-CQI.git
+   cd EduPulse-CQI
    ```
 
 2. **(Optional) Create and activate a virtual environment:**
